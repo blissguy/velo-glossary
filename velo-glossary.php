@@ -5,12 +5,12 @@
  * Author:          MixBus Marketing
  * Author URI:      https://mixbusmarketing.com
  * Text Domain:     velo-glossary
- * Version:         1.12.0-beta.1
+ * Version:         1.12.0
  * Requires at least: 6.9
  * Requires PHP:    8.0
  * License:         GPLv2 or later
  * License URI:     https://www.gnu.org/licenses/gpl-2.0.html
- * Update URI:      false
+ * Update URI:      https://mbm-plugin-updates.tom-c85.workers.dev/v1/velo-glossary
  *
  * @package         Velo_Glossary
  */
